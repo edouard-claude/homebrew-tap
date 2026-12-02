@@ -6,25 +6,25 @@ cask "snip" do
     end
   end
 
-  version "0.26.0"
+  version "0.27.0"
 
   on_macos do
     on_arm do
-      sha256 "546b906c0a7cd738f2e4c4ed7a6b991b4e94df2f5fccc104207e02af7042df0f"
+      sha256 "c5aee5dc1cdac4a4019dafa69b9849d6b82f76386f10b0e02353b6a50425c6a7"
       url "https://github.com/edouard-claude/snip/releases/download/v#{version}/snip_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0f8e0def2b0ad600bc30c32a73713db5261e8ef3539ce6caaa536e0cf413cd24"
+      sha256 "db0d3b234caf37be5637aaa8460611b60342120ccabfd0bd4296760d9df9e89f"
       url "https://github.com/edouard-claude/snip/releases/download/v#{version}/snip_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "255eb1a9cdf764f211a58a653e93d9ce5744a01de293ca9ba25b5255ac1498f9"
+      sha256 "1cb202392fea974738395e26dfe3201ed61a41abec1257e85c07731fd36a7d01"
       url "https://github.com/edouard-claude/snip/releases/download/v#{version}/snip_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "59659bea445f95be73b3084c249653c973148bac30674861aa35d8446bf92bf5"
+      sha256 "3685dbbfa8b64b0805cd01d77535070f3ffc12cb070aa51f721c0a53897e6a43"
       url "https://github.com/edouard-claude/snip/releases/download/v#{version}/snip_#{version}_linux_amd64.tar.gz"
     end
   end
